@@ -1,0 +1,17 @@
+'use strict';
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const html=fs.readFileSync('ui.html','utf8');
+const code=html.slice(html.indexOf('// Maintain a live connection'),html.indexOf("document.body.dataset.feature='time';"));
+assert(code.includes('api/page-connection'));
+const handlers={},connections=[];
+const context={window:{EventSource:class{constructor(url){this.url=url;this.readyState=0;this.closed=0;connections.push(this)}close(){this.readyState=2;this.closed++}},addEventListener(name,fn){handlers[name]=fn}}};
+vm.createContext(context);vm.runInContext(code,context);
+assert.strictEqual(connections.length,1);assert.strictEqual(connections[0].url,'api/page-connection');
+handlers.pageshow({persisted:false});assert.strictEqual(connections.length,1,'initial pageshow must not create a duplicate stream');
+handlers.pagehide({persisted:false});assert.strictEqual(connections[0].closed,1);
+handlers.pageshow({persisted:true});assert.strictEqual(connections.length,2,'BFCache / refresh must reopen the stream');
+handlers.pagehide({persisted:true});assert.strictEqual(connections[1].closed,1);handlers.pageshow({persisted:true});assert.strictEqual(connections.length,3);
+assert.strictEqual(handlers.visibilitychange,undefined,'backgrounding alone must not detach');
+assert.doesNotThrow(()=>vm.runInNewContext(code,{window:{addEventListener(){}}}),'old nonbrowser test hosts may lack EventSource');
+console.log('PASS: page connection, no duplicate attach, close cleanup, page restore and background tab behavior');
+console.log('DONE: page connection checks completed');

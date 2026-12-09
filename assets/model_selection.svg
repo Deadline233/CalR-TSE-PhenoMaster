@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 392" width="900" height="392" role="img" aria-labelledby="flow-title flow-desc">
+  <title id="flow-title">CalR 两组比较模型选择流程</title>
+  <desc id="flow-desc">每只动物在每个指标、窗口和时段贡献一个均值。体重非依赖指标使用单因素 ANOVA。体重依赖指标以总质量为协变量，先在完整模型中检验组别与总质量的交互作用。交互 P 小于 0.05 时保留交互 GLM，P 大于等于 0.05 时改用共同斜率 ANCOVA。无法估计时报告原因。</desc>
+  <defs><marker id="end" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#547583"/></marker></defs>
+  <rect width="900" height="392" fill="#fff"/>
+  <g fill="none" stroke="#547583" stroke-width="1.8" marker-end="url(#end)">
+    <path d="M450 48 V63 H159 V83"/><path d="M450 63 H588 V83"/>
+    <path d="M159 155 V280"/><path d="M588 155 V179"/>
+    <path d="M588 229 V244 H455 V280"/><path d="M588 244 H742 V280"/>
+  </g>
+  <g stroke-width="1.3">
+    <rect x="256" y="5" width="388" height="43" rx="7" fill="#ecf2f5" stroke="#9bb0ba"/>
+    <rect x="28" y="86" width="262" height="69" rx="7" fill="#f0f5fa" stroke="#9bb4c8"/>
+    <rect x="335" y="86" width="506" height="69" rx="7" fill="#eff7f5" stroke="#8eb9ae"/>
+    <rect x="390" y="182" width="396" height="47" rx="7" fill="#fff" stroke="#8eb9ae"/>
+    <rect x="28" y="283" width="262" height="62" rx="7" fill="#f0f5fa" stroke="#9bb4c8"/>
+    <rect x="324" y="283" width="262" height="62" rx="7" fill="#eff7f5" stroke="#8eb9ae"/>
+    <rect x="611" y="283" width="262" height="62" rx="7" fill="#eff7f5" stroke="#8eb9ae"/>
+  </g>
+  <g font-family="Arial,'Microsoft YaHei','Noto Sans CJK SC',sans-serif" text-anchor="middle" fill="#193544">
+    <text x="450" y="33" font-size="18">每个指标与时段，每只动物一个观测均值</text>
+    <g font-size="19"><text x="159" y="113">体重非依赖指标</text><text x="588" y="113">体重依赖指标</text></g>
+    <g font-size="15"><text x="159" y="139">RER、体温、跑轮、身体活动量</text><text x="588" y="139">VO₂、VCO₂、EE / Heat、进食量、饮水量</text></g>
+    <text x="588" y="202" font-size="16">以总质量（g）为协变量</text>
+    <text x="588" y="222" font-size="14">完整模型检验组别 × 总质量的交互作用</text>
+    <g font-size="15" fill="#355d61"><text x="512" y="267">P ≥ 0.05</text><text x="680" y="267">P &lt; 0.05</text></g>
+    <g font-size="19"><text x="159" y="309">单因素 ANOVA</text><text x="455" y="309">共同斜率 ANCOVA</text><text x="742" y="309">含交互项的 GLM</text></g>
+    <g font-size="14"><text x="159" y="332">比较两组均值</text><text x="455" y="332">估计体重调整后的组间差异</text><text x="742" y="332">在指定参考体重处比较两组</text></g>
+    <text x="450" y="377" font-size="14" fill="#516570">如参与比较的动物缺少总质量，或相应模型无法估计，结果表会说明原因。</text>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use TSE TimePlot in research, cite the version used and acknowledge the CalR methods paper below."
+type: software
+title: TSE TimePlot
+authors:
+  - name: TSE TimePlot contributors
+version: '1.2.34'
+date-released: '2026-12-08'
+license: MIT
+keywords:
+  - indirect calorimetry
+  - energy balance
+  - TSE PhenoMaster
+  - CalR
+references:
+  - type: article
+    title: 'CalR: A Web-Based Analysis Tool for Indirect Calorimetry Experiments'
+    authors:
+      - family-names: Mina
+        given-names: Amir I.
+      - family-names: LeClair
+        given-names: Raymond A.
+      - family-names: LeClair
+        given-names: Katherine B.
+      - family-names: Cohen
+        given-names: David E.
+      - family-names: Lantier
+        given-names: Louise
+      - family-names: Banks
+        given-names: Alexander S.
+    year: 2018
+    journal: Cell Metabolism
+    volume: 28
+    issue: 4
+    doi: 10.1016/j.cmet.2018.06.019

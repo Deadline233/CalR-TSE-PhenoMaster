@@ -1,0 +1,45 @@
+name: Release assets
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows-portable:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+          cache: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Verify version and public inputs
+        env:
+          RELEASE_TAG: ${{ github.ref_type == 'tag' && github.ref_name || '' }}
+        run: python -B qa/release_assets.py --check --tag "$RELEASE_TAG"
+      - name: Test the public source tree
+        run: python -B qa/check_public.py --output ci-output
+      - name: Build the Windows portable ZIP
+        run: python -B qa/release_assets.py
+      - uses: actions/upload-artifact@v7
+        with:
+          name: tse-timeplot-release-assets
+          path: |
+            dist/release/*.zip
+            dist/release/SHA256SUMS.txt
+            RELEASE_NOTES.md
+          if-no-files-found: error

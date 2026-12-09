@@ -1,0 +1,5742 @@
+[
+ {
+  "scope": "all",
+  "source": "\" aria-label=\"个体曲线颜色\"><input type=\"text\" id=\"",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "\" aria-label=\"绘制",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "\" class=\"smallbtn export\">导出PDF",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "\" class=\"smallbtn export\">导出SVG",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "\" class=\"window-input\" type=\"datetime-local\" step=\"1\">",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "\" maxlength=\"7\" placeholder=\"#RRGGBB\" aria-label=\"十六进制颜色\"><button id=\"",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "\" type=\"number\" min=\"0\" step=\"any\" placeholder=\"通用值\">",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "\" type=\"number\" step=\"any\" placeholder=\"可为负、0或正\">",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "\">PDF",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "\">批量另存该指标图形",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "\">数据CSV",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "\">第",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "#RRGGBB",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "(partial)",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "- Day {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "- Day {1} [{2}-{3}]",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "- group comparison [{1}-{2} h]",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": ".acc累计列；按源文件模式分析/导出时先作差。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "/ 8 只。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "/ 无原始记录",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "/ 第",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "1点：不做跨点平滑",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "24 h",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "; 交互P=",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": ">A组",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": ">B组",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": ">不纳入",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": ">确认该Run源时段",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Ambulatory activity",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "A组",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "BOX {1}动物编号不一致：{2} / {3}，请核查是否同一只动物",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "BOX {1}在第二份续接界点后没有有效记录，请核对该动物的实验范围",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "BOX {1}缺少有效记录",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "BOX编号对应表（按源Run原始开始时间；同起始时间按界面顺序）：\n最早Run的原BOX保留，后续Run从其最大BOX+1连续分配；每个Run内按数值BOX排序。映射按源动物表一次确定，裁剪不压缩编号。\nCSV顶部动物/体重表及主数据表的BOX同步采用结果编号；Animal No.保留带Run前缀的动物身份，分组、体重和实测值不随BOX重新分配。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "BOX编号已达到整数上限，无法继续编号",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Body mass",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Body mass (g)",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Body mass -",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Body temperature",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "B组",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "CSV 数据",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "CSV包含A/B筛除后的逐条值及Non留存记录，绘图插值不写入数据。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "CSV导入失败，文件总量限制128MB：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "CSV日期",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "CSV日期 {1}；进食 {2}；饮水 {3}。重新导入请选择 {4}，摄入类型优先按文件设置自动读取。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "Cage temperature",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Change in body mass (g)",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Combine保留每个Run独立动物身份；相同笼号或编号不会合并为同一只鼠。分组与体重沿用当前填写值。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Combine将各Run作为独立动物批次；BOX按原始Run起始时间排序，最早Run保留原BOX，后续Run接续最大编号。动物身份、分组和体重保留；对齐本身不进行批次效应校正。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Combine：先对齐不同动物批次，再保留最大重叠或自定义日期时间范围；输出一个合并CSV和处理说明TXT；按原始测试时间接续BOX编号，顶部动物表与逐条数据同步。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Continuous按指定映射合并同鼠身份，沿用目标动物的分组与体重，不将同鼠多文件作为多只动物。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Continuous按核对的动物映射续接；n按真实动物ID计数。累计摄入量不跨原Run边界作差，体重使用目标动物表，可在分析前修改。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Continuous需要为每只后续Run动物指定首个Run中的对应动物：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Continuous：同一批动物的记录续接，先核对映射与裁剪；同一只动物不会因多文件重复计入n。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Crop runs有新选文件尚未读取，请先读取或取消本次选择。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Crop不合并动物身份，不重新分配BOX。每个cropped_Rxx.csv保留本次导入文件的原日期时间；分析范围图及应用到Time plots使用所选对齐方式。Source.DateTime/Subject/Run保留更早来源信息。内部摄入在完整源记录中转换为间隔增量后裁切；CSV再按各导出通道设置表示。首条无前值或计数器下降为空。\n原始输入字节保留在包内input。应用或恢复原始数据后，Time plots筛除快照失效，须重新分析；本裁切不执行异常筛除或组间统计。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Crop分别裁切各Run，不重编号BOX、不合并动物身份。逐Run CSV保留本次导入的原日期；应用到Time plots使用所选时间对齐方案。摄入已在完整源记录上转换为间隔增量，不重复差分。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Dark",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Day {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "EE端点缺失、负值或QC未通过",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Each point represents one animal.",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Elapsed time",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Energy expenditure",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "F(1, {1}) = {2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "Food intake",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Group",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Group A",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Group B",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Group × mass",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Heat / EE",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Individual curves ({1} animals)",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "Interaction GLM",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "JSON 配置",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Light",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Locomotor activity",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "MW U",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Mass (common slope)",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Mass (slope in group A)",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Model not estimable",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "No valid animal means",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Non以Group=Non、Group.Code=2保留，不参与A/B筛除。临时文件随本程序退出清理。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Non记录保留当前时窗内的源读数与间隔摄入，可导出后重新导入；不参与A/B筛除。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Observed EB",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Observed EE",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Observed EI",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Observed animals",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Observed cumulative energy (kcal)",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Observed cumulative energy -",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Observed energy balance (kcal)",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Overall",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "P < 0.0001",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "P =",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "P = NA",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "P: not estimable",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "P<0.0001",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "PDF",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "PDF 文档",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Partial day",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Period",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "QC包含结束观测作为积分端点。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "QC参数CSV不得超过1MB",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "QC参数CSV已读取，请核对动物、热量、体重变化及分析时段。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "QC参数CSV没有填写任何数值",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "QC参数CSV第{1}行不是有效数值；热量必须>0，体重变化可为负数或0",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "QC参数CSV重复动物：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "QC参数文件读取失败：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "QC图与汇总已更新；能量为共同有效时段总量，覆盖率及体重端点信息见表。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "QC坐标范围超出可计算范围，请核对体重和能量单位",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "QC散点仅用于核查内部一致性，不依据象限、拟合残差或4/9参考斜率自动删除动物。能量为饲料可代谢热量估计的摄入减耗能，未测定个体吸收和排泄差异。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "QC散点最低覆盖率必须在0–100%之间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "QC时窗内没有已纳入动物的记录",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "QC的{1}没有可用分析值：{2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "Quality Control - energy balance vs mass change",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Quality Control: energy balance vs mass change",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "RER",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "RER、动物体温、跑轮和活动量采用单因素 ANOVA。VO₂、VCO₂、Heat/EE、进食和饮水先检验组别与总质量的交互作用。原始交互 P < 0.05 时保留交互 GLM，P ≥ 0.05 时采用共同斜率 ANCOVA。散点和箱体来自未平滑的单鼠观测均值。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "RER范围剔除",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "RGB / HEX",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Raw model P values. Lines span the observed mass range of each group.",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Respiratory exchange ratio",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Run / 原始范围",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Run / 实验起止与总时长",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Run {1}：源可用{2} → {3}（{4} h）；明确选用{5} → {6}；需确认={7}，已确认={8}；分析时间{9} → {10}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "Run不存在或重复",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Run范围重叠或相接，无正间隔。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Run裁切时段重复：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "Run：{1}；文件：{2}\n原始范围：{3} 至 {4}\n原始首末跨度：{5}\n采样间隔中位数：{6} min；日期格式：{7}；编码：{8}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "R、G、B均须为0–255的整数。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "SVG",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "SVG 矢量图",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Source: Time plots snapshot",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Split保留源动物身份、分组和体重，每次只分析当前片段。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Split可导出全部片段；每次只应用一个片段进行分析，避免将同鼠不同阶段当作独立动物。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Split：把一次长记录划分为多个窗口，可导出全部片段，当前分析只使用所选的一片。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Student t",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "TSE TimePlot",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "TSE TimePlot {1} · Continuous runs\n首段：{2} → {3}\n第二段：{4} → {5}\n原始间隔：{6}（{7}秒）；自动方式：{8}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "TSE TimePlot {1} · Crop runs处理说明\n生成时间：{2}\n源文件指纹：{3}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "TSE TimePlot {1} 数据处理说明\n生成时间：{2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "TXT 说明",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "The group contrast at the reference mass involves extrapolation beyond the observed overlap.",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Time (h)",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Time plots · {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "Time plots分析期间数据设置已变化，请重新更新。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Time plots指标不存在或重复：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "Time plots数据已临时保存，建议点击“另存为CSV”选择文件名和导出位置。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Time plots数据已临时保存，建议点击“另存为CSV”选择文件名和导出位置。 包含未平滑的有效逐条数据、各样本组名（{1}）及A/B编码。 Non以Group=Non、Group.Code=2保留，不参与A/B筛除。临时文件随本程序退出清理。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "Time plots数据已临时保存，建议点击“另存为CSV”选择文件名和导出位置。 包含未平滑的有效逐条数据、各样本组名（{1}）及A/B编码。 {2} Non以Group=Non、Group.Code=2保留，不参与A/B筛除。临时文件随本程序退出清理。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "Time plots数据已更新，请重新分析",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Time plots来源已核验 · 快照",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Time plots来源已核验 · 快照 {1} · {2}；时窗内 {3} 行，删除 {4} 行，保留 {5} 行。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "Time plots来源已核验 · 快照 {1} · 时窗 [{2}, {3}) h · {4}；时窗内 {5} 行，删除 {6} 行，保留 {7} 行。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "Time plots筛除快照缺失或已更新，请重新分析并使用最新结果",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "TimePlot.Context批次或动物数量超出范围",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "TimePlot.Context无效：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "TimePlot.Context缺少批次、动物或时间参考",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "TimePlot.InputTime无效",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "TimePlot.Order无效",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "TimePlot.Reference时间无效",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "TimePlot.Row无效",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "TimePlot逐条时间/动物/批次/顺序字段不一致",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Total body mass (g)",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "UTF-16文件字节数不完整",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Valid mass–outcome pairs: {1} / {2}. Model estimates unavailable.",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "Water intake",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Welch t",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Wheel rotations",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Wheel running distance",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Y轴上限必须大于下限",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "Y轴范围必须为有限数值",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "ZIP 压缩包",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "adjusted P",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "box plots",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "endpoint n={1} ({2})",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "g 处，B − A =",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "group mean and SEM",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "h。当前可比较",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "individually smoothed animal curves with endpoint IDs",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "m=",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "m={1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "m={1}，可估",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "m={1}，可估 {2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "m={1}，可估 —",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "m=—",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "m=—，可估",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "m=—，可估 {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "m=—，可估 —",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "manual mass-change input",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "min名义窗口；只影响图形",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "min）。须有同源两端观测；长缺口/边界不外推。补点不参与统计或QC积分。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "{1} (n={2})",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} / {2} h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} / 不足24h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} / 不足24h / 无原始记录",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} / 完整24h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} / 完整24h / 无原始记录",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} / 第{2}天",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} / 第{2}天 /",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} / 第{2}天 / {3}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} CSV包含A/B筛除后的逐条值及Non留存记录，绘图插值不写入数据。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} P={2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} [{2}, {3}) h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} [{2}]：可用{3} → {4}；源裁切[{5}, {6}]；应用到分析[{7}, {8}]；需确认={9}，已确认={10}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} {2}：{3} → {4}；测试{5} h；采样中位{6} min；最长相邻采样缺口{7} min",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} · cage",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} · cage {2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} · {2} · CSV；{3}只动物，{4}行；{5} → {6}；进食{7}，饮水{8}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} · {2} · {3}；{4}只动物，{5}行；{6} → {7}；进食{8}，饮水{9}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} · 第{2}天",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} · 第{2}天 · {3}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} · 第{2}天（不足24h）",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} · 第{2}天（不足24h） · {3}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} → {2}：后者起点−前者终点 {3} h；正间隔{4} h；实际相交{5} h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} 中没有可用的指标和单位。{2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} 仅影响导出表示，不改变原始文件、预览范围或应用到Time plots的数据。累计列为每只动物、本次连续Run的已知增量从0累加；缺失仍为空，附Export.*.Interval增量列供本程序准确重导入。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} 仅影响导出表示，不改变原始文件、预览范围或应用到Time plots的数据。累计列为每只动物、每个源Run的已知增量从0累加；缺失仍为空，附Export.*.Interval增量列供本程序准确重导入。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} 仅影响导出表示，不改变原始文件、预览范围或应用到Time plots的数据。默认保持DMY和每间隔增量；Source.DateTime继续使用年-月-日来源时间。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} 使用了按体重归一化的单位 {2}，组间模型需要每只动物的绝对摄入量",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} 分 {2} 秒",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} 分钟",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} 天 {2} 小时 {3}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1} 小时 {2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}/{2}:text",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}: CSV解析失败：{2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}; 交互P={2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}h{2}min",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}。none表示未额外校正，p_adjusted与模型P相同；其他方法为定制扩展。单图导出保留完整家族。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}不是CSV/CalR文本数据，请导出CalR Data CSV后读取",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}与已导入的{2}字节完全相同，已阻止重复计入动物",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}与起止小时设置不一致",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}个月",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}体重",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}是CalR Session设置文件，缺少逐时测量数据；请选择CalR Data文件",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}未找到CalR逐时数据表，需要Date.Time及subject.id/cage列；Session文件不能用于合并数据",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}没有可用记录，请检查日期格式、表头和数字格式",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}点 × {2} min = {3} min名义窗口；只影响图形",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}第{2}行Continuous.Interpolated无效",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}第{2}行：{3}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}设置无效：{2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}设置行只能包含字段和值，后面的列须为空白",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}设置重复",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}超过单文件64MB限制",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}需要有效数值",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：{2}条重复的动物/时间记录被忽略，请核查原文件",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：{2}行日期/编号无法识别，未导入；请核对DMY/MDY",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：光周期设置无效",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：同鼠记录最长间隔{2}分钟，采样间隔中位数{3}分钟；缺测分箱保留断点，不跨缺口平滑",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：导出摄入类型声明无效",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：已识别{2}为{3}；如有多个传感通道，仅使用当前识别列，不自动合并",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：所选输入 {2} 行 → {3} 行；动物 {4} → {5}；裁剪 {6} 行，重叠处理 {7} 行。 {8}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：所选输入 {2} 行 → {3} 行；动物 {4} → {5}；裁剪 {6} 行，重叠处理 {7} 行。 最终范围 {8}。 {9}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：找不到Date/Time与Animal No./Box主数据表。请在TSE选择Export table Format 1，而非Format 2",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：按整文件无歧义日期自动识别为{2}；请核对下方原始起止时间",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：按文件Export_Date_Order声明读取为{2}；请核对下方原始起止时间",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：文件声明日期{2}，与所选{3}不一致，请按导出设置选择",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：检测到VO2≤0的记录{2}条{3}。原值未自动删除；请结合仪器记录和可选3SD筛除核查",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：第{2}行Filter.GapBefore必须为true/false或空白",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：第{2}行伴随增量无效",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：第{2}行断点标记须为TRUE/FALSE，且TRUE行必须有BOX",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：第{2}行是断点行，测量值须留空",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：第{2}行的断点BOX无法唯一匹配实测动物",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}：累计导出文件缺少{2}伴随增量列",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "{1}；以当前填写值为准，修改后重新生成。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "±3 SD 整行剔除",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "·  时长",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "· 时窗 [",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "· 第",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "。Non以Group=Non、Group.Code=2保留。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "。Time plots确认后的未平滑逐条数据CSV；命中异常规则的记录整行剔除，源数据缺值保留为空。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "。none表示未额外校正，p_adjusted与模型P相同；其他方法为定制扩展。单图导出保留完整家族。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "。可再次另存。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "。家族大小包含请求但无法计算P的比较，缺失P仍导出空值；其余按缺失P=1的保守规则校正。只校正组间P，不校正正态性/方差诊断P、体重交互P或95%CI。单图导出保留完整校正家族。BH控制FDR，BY适用于更一般的依赖结构，Holm控制家族错误率。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "。缺失字符使用Noto Sans SC；SVG由查看软件调用所选系统字体。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "。重新导入请选择",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "一、原始导入范围\nRun数{1}；动物{2}；记录{3}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "一、处理方式\n模式：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "一次最多读取32个Run文件。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "一次最多选择六项Time plots指标",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "三、总体结果及CSV约定\n所选Run读入总行数：{1}\n结果总行数：{2}\n裁剪剔除总行数：{3}；连续续接重叠处理行数：{4}\n动物数：{5} → {6}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "三、结果及导出\n结果{1}行、{2}只动物；总裁剪{3}行。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "三项裁切数据不一致：结束减起始必须等于测试时长",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "不一致，已停止",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "不同run的起始钟表时刻不同；按各run起点归零会改变光周期相位，阴影仅参考共同时间轴",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "不支持或缺少TimePlot.Schema绘图设置版本",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "不支持的导出文件格式",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "不纳入",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "不能自动确认EE单位 {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "不能自动确认气体单位 {1}，支持mL/h、mL/min、L/h、L/min",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "不足 0.0001 次",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "不足1分钟",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "不足24h",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "两个文件已读取，可预览合并并导出CSV及TXT。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "两个文件已选择，请点击“读取这两个文件”。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "两份实验时间重叠：第二份须从第一份结束后开始，请先裁切或核对时间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "两段记录重叠，无正间隔。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "两段间隔：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "两组各需至少 2 只具有有效指标均值的独立动物",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "个Run，可使用下方已读取数据，或在此重新选择两个文件。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "个Run，请核对原始范围并选择裁切方式。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "个run",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "个run、",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "个体曲线的动物ID不能为空或重复",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "个体曲线设置已修改，请点击“更新图形与分析”。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "个体曲线颜色",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "个原始Run；裁切与合并均从这些原始文件重新计算。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "个原始Run；选择首段与后续Run，并核对动物后预览。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "个图形文件另存至",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "个文件，尚未读取；读取成功后按所选方式追加或替换，失败保留已读取Run。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "个月",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "个比较，可估",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "个窗口；时段包含开始、不包含结束。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "个读数",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "临时CSV同步未完成：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "临时CSV已更新，请重试",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "临时CSV生成期间数据已变化，请重新分析",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "为完整显示动物ID，图高由{1}自动增加为{2}像素",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "也可使用已读取的Run",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "二、裁切规则\n模式{1}；应用到分析的对齐方式{2}\n比最大共同窗口多至少24h（含48h与24h相差24h）时，必须明确确认该Run的源裁切时段；按钟表对齐只允许整天平移。自定义模式逐Run指定源日期时间。裁切起止均包含，只保留已有记录，不补点、不补零。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "二、输入及各Run处理\n源小时裁剪使用[开始,结束)，先裁剪、再对齐、最后按合并日期时间范围筛选。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "交互显著。图中为保留交互的 GLM，两组各有一条拟合线。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "交互未达显著。左图显示初始分组斜率，右图显示最终 ANCOVA 的共同斜率。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "人工体重中的动物{1}不属于当前数据集",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "人工体重变化有重复ID或无效值",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "人工模式中缺少该动物的体重变化；不自动改用仪器值",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "仅一个Run，无Run间隔。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "仅在“每只动物一条曲线”或“组均值图中叠加个体曲线”模式可勾选。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "仅影响导出表示，不改变原始文件、预览范围或应用到Time plots的数据。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "以最早记录为0；坐标上限向外取整，包含全部记录；显示省略秒。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "仪器体重记录 ·",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "体温",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "体重\">",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "体重变化",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "体重无净变化，核查称重与能量记录",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "体重有效端点不足2个；静态分组体重不替代时序体重",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "体重末值连续保持{1}h；重复存储值不能证明每条均重新称量",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "体重端点计算超出范围，请核对单位和原始值",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "依据含绘图插值的最终曲线；插值点不计断点",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "保存的Run时间参考无效",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "保存的Run编号重复",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "保存的个体曲线动物不存在：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "保存的动物ID重复",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "保存的动物所属Run无效",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "保存的绘图设置无效：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "保留原始日期时不能平移到另一天；请选择共同日期窗口或改用钟表/起点对齐",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "保留原始绝对日期先后",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "保留原有缺口：窗口越大，缺口影响的窗口越多。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "保留记录",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "修改完成确认失败：没有可核验的结果CSV，请重新确认。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "修改完成，已暂存当前结果。可点击“修改后结果CSV导出”。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "先检查文件时间先后、无跨段重叠、BOX集合及动物编号一致，并确认实际为同一批动物。笼位相同不能单凭程序证明生物学身份。\n间隔≤1h（含恰好1h）：保留真实日期。\n间隔>1h：第二段必须严格>24h；寻找其中第一次出现首段结束钟表时刻的时间界点，剔除该界点及以前的第二段记录，并将后续数据续接到首段末尾。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "先选择源日期格式并导入文件，再完成分组、时窗和筛除设置。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "全时段",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "全部动物为Non：只确认并导出留存记录，不生成A/B绘图或统计。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "全部指标共筛除",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "全部样本为Non，不进行A/B比较。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "全部样本为Non，本次不生成A/B图形或统计。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "全部样本为Non：本次只确认并导出留存记录，不进行A/B绘图或统计。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "公共区域",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "共 {1} 条 · {2} / {3} 页",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "共同斜率 ANCOVA",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "共同时间参考：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "共同时间参考：{1}；QC表 {2}只，散点 {3}只，方向不一致 {4}只{5}；未绘制 {6}只（原因见下表）；坐标范围自动覆盖所有可绘样本。提示不自动剔除数据。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "共同时间参考：{1}；时窗 [{2}, {3}) h。每条曲线是一只动物的独立滚动均值，无个体SEM；末端标签为动物ID。下方统计仍基于所有A/B分组动物。短缺失补点仅用于绘图；滚动相邻点不是独立样本。补点及窗口标记见完整分析包。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "共同时间参考：{1}；时窗 [{2}, {3}) h。组曲线阴影为SEM；所选个体叠加也按当前点数独立滚动。短缺失补点仅用于绘图；滚动相邻点不是独立样本。补点及窗口标记见完整分析包。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "共同有效覆盖率不足，仅表中保留",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "分动物参数需要subject.id列；通用热量应为单行kcal_per_g",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "分动物饲料热量有重复ID或无效值",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "分析时窗、分组、体重、光周期、摄入模式或筛除设置已更改；请先重新运行Time plots，禁止使用陈旧筛除数据",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "分析时窗内没有已分组的记录，请检查分组与时间范围",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "分析范围",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "分组 A:",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "分组 A: {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "分组 A: {1} / B:",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "分组 A: {1} / B: {2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "分组不同，结果沿用第一份的分组",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "分组名称最多100个字符",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "分组或体重设置无效",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "分组设置过大",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "分钟",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "初始交互 P",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "初始交互 P {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "初始交互 P {1} · F(1, {2}) = {3}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "初始对齐后的最大共同窗：{1} → {2}；{3} h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "初始对齐范围：{1} 至 {2}；所选源日期造成额外平移{3} h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "动态模板",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "动物",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "动物ID",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "动物ID标签过长，请增大图宽或减少同图动物数",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "动物{1}已设为不纳入，请先调整分组或取消选择该曲线",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "动物{1}的Date/Time与TimePlot.InputTime对齐设置不一致",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "动物{1}的能量数值超出范围，请核对热量与原始单位",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "动物{1}的颜色必须为 #RRGGBB",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "动物{1}缺少饲料热量：请输入通用kcal/g或补全分动物值",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "动物体温需要摄氏度数据，当前单位为 {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "动物标识{1}不在当前数据集中",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "动物标识{1}在多个Run重复，请使用模板中的完整Run:动物ID",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "动物编号",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "包含未平滑的有效逐条数据、各样本组名（",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "十六进制颜色",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "单因素 ANOVA",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "单图导出请选择一个指标及对应图形；逐日模式需要指定测试天",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "单次逐日比较最多366个窗口，请缩小开始天和结束天",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "单独CSV和TXT导出适用于Combine；其他模式请导出整理包",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "占位文字",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "原位编辑",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "原始Run已变化，请重新选择并预览续接",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "原始导入已变化",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "原始导入已变化，请刷新裁切范围",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "原始导入文件已变化，请重新读取范围并选择裁切/合并窗口",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "原始数据已变化，请重新预览",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "原始文件已变化，请重新读取",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "原始文件已变化，请重新预览裁切",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "原始记录起止和段间间隔均显示到秒。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "原始输入字节不修改。结果Date/Time为整理后日期时间；Source.DateTime/Source.Subject/Source.Run为原始来源。\nCSV为本程序可重新导入的TSE兼容规范表，气体用mL/h，Heat用kcal/h，动物编号带Run前缀以避免重复。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "原文件已变化，请重新预览",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "参考体重",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "参考体重 {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "参考体重 {1} g",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "参考体重超出两组实测体重的共同范围，此对比涉及外推。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "发生非整天平移；时间轴阴影使用整理后时刻，明暗统计仍按原始钟表时刻",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "另存为期间Time plots数据或组名已更新，请重试；目标文件未写入",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "另存为未完成：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "另存为未完成：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "另存为窗口已打开，请先完成或取消",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "另有{1}行未展开；{2}条无效范围未显示。轴与间隔按所有有效范围计算。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "只、",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "只个体；点击更新图形与分析。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "只保留最终范围内原有记录，不插值、不补零、不重采样；两个Run不要求逐秒时间戳完全相同。内部缺失仍保留为缺失。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "只动物、",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "只动物。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "只动物。原始日期范围与分析对齐范围分别见下方。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "只动物。请核对日期解析、分组和体重，再更新图形。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "只动物曲线；统计A组",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "只动物，",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "只（原因见下表）；坐标范围自动覆盖所有可绘样本。提示不自动剔除数据。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "只，散点",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "只，方向不一致",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "可为负、0或正",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "可以关闭此标签页。再次使用时双击 TSE_TimePlot.exe。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "可勾选样本数据分析；勾选后更新Time plots。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "可填写通用热量，或导入带subject.id和kcal_per_g的分动物CSV。人工体重变化文件列名为delta_mass_g。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "可用范围",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "可自动取共同窗，也可自定义",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "可自动取共同窗，也可自定义；多出 {1} h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "各Run或片段起点归零，参考最早Run起点",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "各Run测试时长之和",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "合并时间范围仅适用于Combine",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "合并结束日期时间必须晚于开始日期时间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "合并范围内{1}没有记录；请调整日期时间，确保每个选中的Run均保留数据",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "合并范围选项：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "同一Run内不能将两只动物映射到同一只目标动物",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "同一动物的记录时段重叠：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "同图最多8只动物，请先取消一只再换选。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "同图最多绘制8只动物，请减少所选动物",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "含交互 GLM，组间差异随总质量变化",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "启用样本数据分析并更新Time plots后显示。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "四、导入及处理提示",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "图宽应在 500–4000，高在 280–2500",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "图形与分析已更新。可导出SVG、PDF，或包含原始输入及审计表的完整分析包。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "图形导出数据的结尾无效。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "图形导出未完整接收。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "图形导出的文件名无效。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "图形已更新，请重新开始导出。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "图形已更新，请重新生成后导出",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "填写两项",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "增量",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "多重校正应为BH、BY、holm或none",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "天：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "字体或线宽超出允许范围",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "字段仍包含/kg单位，必须导出VO2(3)、VCO2(3)、H(3)",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "存在重复笼位",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "完成数据及绘图设置后，点击“修改完成”确认并保存全部设置，再导出CSV。修改任一保存设置后需重新确认。Non样本保留时窗内源读数，不参与A/B筛除、绘图或统计。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "完整24h",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "实际总平移：{1} h（{2}天）\n对齐后、最终筛选前：{3} 至 {4}\n结果记录范围：{5} 至 {6}\n读入记录：{7}；源小时裁剪剔除：{8}；最终合并窗口剔除：{9}；保留：{10}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "实际计算来源：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "实际计算来源：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "实验开始",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "实验总时长",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "实验总时长 {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "实验总时长 {1} h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "导入或Combine结果已变化，请重新运行Time plots",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "导入文字配置失败：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "导入文字配置失败：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "导入方式请选择追加或替换",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "导出CSV＋处理说明包",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "导出PDF",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "导出SVG",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "导出当前方案 CSV / 设置",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "导出文件名无效",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "导出文字配置失败：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "导出文字配置失败：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "导出日期格式：{1}；进食：{2}；饮水：{3}。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "导出日期请选择DMY、MDY或YMD",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "导出期间数据设置已更改，请重新确认后导出；文件未写入",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "导出设置只改变CSV日期表示和摄入表示，不改变范围、动物、BOX或应用到Time plots的数据。Source.DateTime继续使用无歧义的年-月-日来源时间。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "导出进食/饮水请选择每间隔增量或累计值",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "将片段首点所在日期平移到源Run起始日期，保留钟表时刻",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "将较新Run的起始日期平移到所选Run最早的起始日期，保留钟表时刻和持续时间（整数天平移）",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "小时",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "尚无与当前设置匹配的Time plots筛除结果；请先前往Time plots分析。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "差异标注方式请选择星号或四位小数P值",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "差异比较线请选择仅短横线或短横线加两端竖线",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "差异线位置请选择统一顶端或贴近数据",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已保存",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已保存 {1} 条文字。下次启动会自动应用。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已保留当前文件，请继续选择另一个Run。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已到末端或窗口上限，请先修改已有窗口。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已加入草稿。可以预览，或应用并保存。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已取消另存为。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已取消另存为，临时CSV仍保留。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已取消尚未读取的文件。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已取消批量另存。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已取消本次选择，使用已读取Run",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已另存Time plots CSV：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已另存Time plots CSV：{1}。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已另存为",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已另存为 {1}。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已另存为 {1}。Non以Group=Non、Group.Code=2保留。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已另存为 {1}。Time plots确认后的未平滑逐条数据CSV；命中异常规则的记录整行剔除，源数据缺值保留为空。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已另存为 {1}。{2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已启用RER范围整行筛除：RER<0.5或>1.3，剔除{1}条同鼠同时间记录的全部指标；保留边界值；随后才计算可选±3SD",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已启用；更新Time plots后按本次实际绘出的各个样本和指标生成表格。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已在草稿中恢复全部默认文字。应用并保存后生效。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已填写自定义日期",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已导入",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已导入 {1} 个run、{2}只动物。请核对日期解析、分组和体重，再更新图形。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已导入 {1} 条至草稿。核对后应用并保存。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已导入结果CSV，已恢复保存的时间、光周期、摄入及全部绘图设置和个体配色。点击更新图形与分析还原图形；修改后请重新点击修改完成。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已将",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已将 {1} 个图形文件另存至 {2}。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已应用为同一批动物的一个连续Run，请重新完成Time plots分析。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已应用所选筛除",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已应用整理结果；请核对分组、体重和分析时窗。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已应用裁切并进入Metabolic analysis / Time plots；请核对分组和时窗。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已恢复Time plots完整绘图设置、原动物ID、Run与时间参考。数据表是筛除后的间隔值；原摄入选项作为已保存设置还原，不再次差分。同一筛除设置不重新估计3SD；CSV不含已删除读数或时窗外数据。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已恢复原始导入；请核对分组。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已恢复原始文件，请重新完成Time plots。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已恢复此处文字。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已成功读取两个独立文件（R01、R02）。请核对动物分组、时间范围及摄入量类型，再选择合并方案。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已手动选择未剔除原始数据：未应用Time plots快照，RER范围/±3SD均不执行。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已手动选择未剔除原始数据；运行时服务器将核验原始数据来源。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已打开Quality Control，请填写或导入饲料可代谢热量（kcal/g）。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已按每个run列表前半/后半分配。请核对实际处理组身份后更新图形。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已按续接后的真实动物列表前半/后半填写，请核对实际处理组。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已撤销未保存改动。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已生成预览，尚未改变当前分析数据。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已确认全部Non样本的留存数据，可导出修改后结果CSV。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已确认的",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已确认；",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已确认；分析范围 {1} → {2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已绘制",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已读取",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已读取Run发生变化，请刷新后重新追加",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已读取{1}个Run，请核对原始范围并选择裁切方式。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已读取两份Run，请核对先后顺序、BOX和动物身份，再预览。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已选择",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已选择 {1} / 8 只。当前为组均值模式；切换为个体模式或勾选叠加后生效。选择仅控制图形，统计仍使用下方A/B分组。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已选择 {1} / 8 只。当前叠加所选个体曲线。选择仅控制图形，统计仍使用下方A/B分组。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已选择 {1} / 8 只。当前绘制所选个体曲线。选择仅控制图形，统计仍使用下方A/B分组。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已选择A组 {1} / {2} 只个体；点击更新图形与分析。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已选择B组 {1} / {2} 只个体；点击更新图形与分析。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已选择{1}个文件，尚未读取；读取成功后按所选方式追加或替换，失败保留已读取Run。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已选择源日期格式；本设置用于下一次文件导入，不重新解释已读取数据。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已选择，尚未读取：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已选择，尚未读取：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已通过：间隔",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "已通过：间隔 {1}；按原时间续接；新增空白断点 {2} 行，第二段剔除 {3} 行；结果 {4} 行、{5} 只动物。{6}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "已通过：间隔 {1}；按结束钟表时刻续接；新增空白断点 {2} 行，第二段剔除 {3} 行；结果 {4} 行、{5} 只动物。{6}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "带Time plots绘图设置的结果CSV请单独导入以还原；合并多个文件请使用Data processing tools",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "平均数标识请选择菱形、十字线、方块或无标识",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "平均数标识颜色应为 #RRGGBB",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "年 / 月 / 日",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "应用RER 0.5–1.3整行筛除后，所选指标在时窗内没有有效读数；请核查时窗或关闭此选项",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "当前为原始导入；Combine默认对齐起始日期并保留最大共同重叠范围。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "当前为组均值模式；切换为个体模式或勾选叠加后生效。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "当前叠加所选个体曲线。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "当前已应用",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "当前已应用 {1}；可从原始数据重新预览。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "当前已有",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "当前已有 {1} 个Run，可使用下方已读取数据，或在此重新选择两个文件。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "当前已读取",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "当前已读取 {1} 个原始Run；裁切与合并均从这些原始文件重新计算。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "当前已读取 {1} 个原始Run；选择首段与后续Run，并核对动物后预览。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "当前拆分窗口没有记录",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "当前数据修改已确认：导出",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "当前数据修改已确认：导出{1}只动物、{2}行，其中Non {3}只、{4}行（Group=Non、Group.Code=2）。可导出修改后结果CSV。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "当前数据修改已确认：导出{1}只动物、{2}行，其中Non {3}只、{4}行（Group=Non、Group.Code=2）。可导出修改后结果CSV。全部样本为Non，本次不生成A/B图形或统计。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "当前数据修改已确认：导出{1}只动物、已确认的行，其中Non {2}只、{3}行（Group=Non、Group.Code=2）。可导出修改后结果CSV。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "当前数据修改已确认：导出{1}只动物、已确认的行，其中Non {2}只、{3}行（Group=Non、Group.Code=2）。可导出修改后结果CSV。全部样本为Non，本次不生成A/B图形或统计。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "当前数据尚未分析。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "当前数据未生成所选QC图：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "当前方案尚无可用范围。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "当前时窗内没有可导出的A/B有效读数或Non留存记录",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "当前没有可用的逐Run时间窗；请核对重叠范围或选择自定义裁切。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "当前绘制所选个体曲线。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "当前设置未生成可用结果。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "当前设置没有可用分析结果。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "待确认",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "必须为true或false",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "必须为有限数值",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "必须确认",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "必须确认；多出 {1} h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "总质量 P",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "总质量 P {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "总质量 P {1} · F(1, {2}) = {3}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "总质量回归",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "总质量回归图使用各组实测体重范围。斜率检验来自初始分组斜率模型。选择 ANCOVA 时，图中并列显示初始拟合与最终共同斜率拟合。保留交互时，同一组分组回归线用于斜率检验与最终模型。横轴为总质量（g），纵轴为动物在该指标和时段内的观测均值。回归图的三个 P 均为原始模型 P 值。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "总质量无变异，无法估计交互作用和体重效应",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "恢复绘图缺少{1}列",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "所选Run对齐后没有正时长的共同重叠范围；请调整源窗口或改用自定义合并时间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "所选Time plots指标均未生成有效图形：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "所选动物{1}不在当前数据集中，请重新选择",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "所选动物{1}在当前指标/时窗/QC及滚动设置下没有完整有效窗口，未绘制其曲线；可减小滚动点数或调整时窗",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "所选字体：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "所选字体：{1}；PDF实际字体：{2}。缺失字符使用Noto Sans SC；SVG由查看软件调用所选系统字体。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "所选字体：{1}；PDF实际字体：{2}（本机缺少所选字体，已使用后备）。缺失字符使用Noto Sans SC；SVG由查看软件调用所选系统字体。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "所选指标在时窗内没有有效读数",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "所选时窗内体重数值未更新；请核对是否仅沿用了初始体重",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "所选源时段超出当前Run可用范围",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "所选箱线图已不在本次分析结果中，请重新生成",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "所选范围没有可用的24h窗口；请核对起点/天数，或勾选包含不足24h的首尾片段",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "批量另存该指标图形",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "拆分源：{1}；当前片段编号：{2}；同鼠不同片段不作为独立动物。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "拆分窗口超出原Run范围",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "指定的合并范围内没有记录",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "指标与时段",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "按CalR两组模型报告组别P；本次无跨天、时段或指标的额外校正。导出的p_adjusted等于原始P并标记none，不应报告为BH或Tukey校正。当前只有两组，每个模型只有一次组间比较，无需多组Tukey事后检验。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "按原日期续接，保留真实间隔",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "按原时间续接",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "按当前设置生成箱线图。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "按所选源窗口发生非整天平移；明暗统计仍采用原始时刻",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "按所选顺序首尾续接，后段首点置于前段末点后一个采样间隔",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "按每间隔增量解释摄食；请确认不是累计通道",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "按组和明暗期的±3SD筛除整行：任一受检指标越界，删除同鼠同时间记录的全部指标。本次删除{1}行。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "按结束钟表时刻续接",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "按钟表时刻对齐时请选择相同钟表起止的日期窗口；任意钟表时刻请改用起点归零或自定义裁切",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "提示",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "摄食/饮水按所选每间隔增量或累计差分解释；不同run采样间隔不一致时，不宜直接比较每间隔量",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "摄食增量缺失、负值、计数器重置或QC未通过",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "操作未完成：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "操作未完成：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "数据CSV",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "数据已更新，请更新图形与分析。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "数据来源：Time plots已核验的筛除快照 {1}；时窗内{2}行，剔除{3}整行；沿用已计算的筛除阈值。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "数据来源：用户手动确认使用未剔除原始数据；未应用Time plots快照、RER范围或±3SD筛除。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "整个分析时窗",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "整体日历跨度",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "整体日历跨度：{1} → {2}；{3} h\n各Run测试时长之和：{4} h；各Run首末范围并集：{5} h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "整天偏移候选",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "整天偏移候选 {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "整天偏移候选 {1} 个",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "整天偏移候选 {1} 个，仅列前32个，其余可直接输入",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "整理后没有保留记录",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "文件同时出现日/月/年和月/日/年的无歧义记录，不能安全自动混合；请核对原始导出格式",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "文件尚未保存",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "文件并非统一的年/月/日格式，请选择正确顺序或自动识别后重新导入",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "文件顺序错误：第二份实验起始时间必须晚于第一份，请交换文件顺序",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "文字配置包含重复条目。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "文字配置文件的格式或条目数无效。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "文字配置文件超过 4 MB。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "文字配置最多可存 4096 条。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "断点为最终曲线的缺失绘图点；缺失时长为各点分箱宽度之和；滚动首尾未生成的位置不计入",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "断点行仅记录日期、时间、BOX和Continuous.Interrupt标记。所有测量值留空。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "新版Box plots使用CalR模型；请将比较方法设为calr并重新生成，旧的自动t/U设置不再适用",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "方向不一致，需核查",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "方向同向或能量差接近零",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "方案已更改，请重新预览或导出。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无保留记录（编号预留）",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无可用增量，读取",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无可用窗口；请核对时间范围，或勾选包含不足24h的片段。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无效或重复的箱线图指标：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "无效日期 {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "无效的QC模板类型",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无效的分组或体重",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无效的动物分组或体重",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无效的对齐方式",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无效的批次时间偏移",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无效的摄食/饮水数据类型",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无效的摄食/饮水输入模式",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无效的时间对齐方式",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无效的滚动窗口位置",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无效的箱线图时段",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无效的箱线数据表类型",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无效的续接方式",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无效的范围图时间显示方式",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无效的重叠策略",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无正时长共同重叠范围",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无正间隔",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无法估计。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无法保存界面文字。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无法保存界面文字配置：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "无法加载预置文字目录。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无法启动本地界面：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无法将总质量单位 {1} 换算为 g",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "无法建立Time plots临时目录：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "无法识别原始记录的起止时间。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无法识别日期时间 {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "无法读取已保存的界面文字。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无法读取已保存的界面文字配置：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "无法读取界面文字配置或配置超过 4 MB",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "无法读取空白模板单位行：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "无法读取空白模板表头：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "无法读取系统另存为位置：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "无障碍标签",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "日 / 月 / 年",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "日历范围并集",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "日期",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "日期先后无法无歧义自动识别（例如04/05/2026）；请按实验记录手动选择日/月/年或月/日/年后重新导入",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "日期时间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "日期时间越界 {1}，请检查DMY/MDY设置",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "日期格式选择冲突：文件出现10/16/2026一类月份在前的记录，请选择“月/日/年”或“自动识别”后重新导入",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "日期格式选择冲突：文件存在日期在前的记录，请选择“日/月/年”或“自动识别”后重新导入",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "时窗内",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "时窗内{1}条记录缺失RER；缺失不等于超界，本范围规则不自动整行剔除这些记录",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "时窗包含起始、不包含结束。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "时间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "时间分箱必须在 0.1–1440 分钟之间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "时间对齐：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "时间点过多，请增大分箱或缩短分析时间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "时间缺口超过最长积分间隔",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "时间范围：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "时间范围：{1} → {2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "明期",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "显示全部所选天",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "显示曲线补了{1}个短缺失分箱；也可能包括QC后形成的空箱，仅用于展示，原始读数、剔除名单、每鼠均值和P值均未加入补点。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "显示补点",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "暗期",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "更新QC图与汇总",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "更新图形与分析",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "更新图形后显示；动物曲线选择不改变A/B统计分组。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "更新箱线图与分析",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "替代文字",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "最多补连续",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "最多补连续 {1} 箱（当前 {2} min）。须有同源两端观测；长缺口/边界不外推。补点不参与统计或QC积分。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "最大共同重叠：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "最大共同重叠：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "最大共同重叠：{1} 至 {2}；{3}；精确时长 {4} 小时",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "最大共同重叠：{1}；{2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "最大共同重叠：无正时长共同范围",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "最大连续补点数必须在0–120个分箱之间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "最大重叠时间合并（所有选中Run范围的交集）",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "最早Run没有可识别的非负整数BOX；保留其原BOX，后续编号从该Run动物数+1开始。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "最终斜率（每 g）为",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "最终筛选范围（含起止）：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "最终筛选范围（含起止）：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "最终筛选范围（含起止）：{1}；实际保留记录：{2} → {3}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "最终筛选范围：[{1}, {2}]（起止端点均保留）\n合并总时长：{3}；精确时长 {4} 小时（结束减开始，不额外增加采样间隔）",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "最终范围",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "最长积分间隔应为0（自动）或不超过10080分钟",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "月 / 日 / 年",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "有效共同时段累计能量 ·",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "有效动物数不足，无法估计误差",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "有文字条目超出长度限制，或页面范围、动态占位符无效。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "服务返回错误",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "服务返回错误 {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "未找到必需列；饲料CSV需kcal_per_g，体重CSV需subject.id和delta_mass_g",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "未知绘图设置{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "未选择文件",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "未额外校正",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "本地程序已退出",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "本次分析未完成，请调整筛除选项或时窗后重试。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "本次所有已选指标、天和时段合为一个检验家族",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "本次整理不执行RER范围或±3SD质量筛除，不按体重归一化，也不进行组间统计或批次校正；这些由后续分析设置决定。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "本次未启用RER范围或±3SD，未按异常规则删除数据",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "本次未启用RER范围或±3SD，未按异常规则删除数据。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "本次没有可分析的个体曲线，请检查所选动物及绘图设置。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "本次连续Run",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "本次选择已取消，继续使用已读取数据。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "本窗口无保留记录；编号预留",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "条 ·",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "条文字。下次启动会自动应用。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "条至草稿。核对后应用并保存。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "条记录",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "样本数据分析仅可在个体曲线模式或叠加个体曲线时启用",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "样本量超出绘制范围，系统自动选择前8个样本",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "核查后显示",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "模型不可识别：体重没有变化、与组别完全对应或动物数不足",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "模型调整均值 A/B:",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "模型调整均值 A/B: {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "横坐标轴刻度方向请选择向外或向内",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "正在匹配摄食、耗能与体重时段，计算QC…",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "正在按动物汇总并拟合CalR模型…",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "正在生成",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "正在生成 {1}…",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "正在计算有效读数、动物均值与矢量曲线…",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "正在识别TSE文件、动物表和主数据表…",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "正在读取两个文件的逐时数据…",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "正在读取所选Run的日期和持续范围…",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "正在预览草稿。可返回工作页面查看，再回到这里保存。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "此处文字已更新。点击“应用并保存”可在下次启动时继续使用。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "此条已恢复默认草稿。应用并保存后生效。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "此浏览器无法选择保存目录，请使用支持目录选择的 Edge 或 Chrome",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "此版本已另存为",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "此版本已另存为 {1}。可再次另存。 包含未平滑的有效逐条数据、各样本组名（{2}）及A/B编码。 Non以Group=Non、Group.Code=2保留，不参与A/B筛除。临时文件随本程序退出清理。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "此版本已另存为 {1}。可再次另存。 包含未平滑的有效逐条数据、各样本组名（{2}）及A/B编码。 {3} Non以Group=Non、Group.Code=2保留，不参与A/B筛除。临时文件随本程序退出清理。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "此系统无法打开原生另存为窗口，请使用支持文件另存为的Edge或Chrome",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "残差Brown–Forsythe:",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "残差Brown–Forsythe: {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "残差SW全部:",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "残差SW全部: {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "残差方差为零或数值上接近零，无法计算可靠的 F 检验",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "每个指标分别包含本次所有已选天和时段（整个时窗模式为所选时段）",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "每个源Run",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "每个点代表一只动物。线段覆盖该组实测体重范围。图中 P 为未经多重校正的模型 P。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "每条曲线是一只动物的独立滚动均值，无个体SEM；末端标签为动物ID。下方统计仍基于所有A/B分组动物。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "每间隔增量",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "没有15min内同一连续曲线段的可比较点，波动项不可判定",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "没有可做QC的已纳入动物",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "没有可导出的箱线图",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "没有可核对的动物",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "没有可用RER数据，无法执行0.5–1.3整行筛除；请补充RER或关闭此选项",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "没有可绘制的完整滚动窗口：请减小滚动点数、调整分箱或短缺失阈值；长缺失和边界不外推",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "没有后续Run需要映射。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "没有找到文字。可调整搜索条件或新增文字规则。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "没有有效动物",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "测试共同参考：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "测试共同参考：{1}；第1天起点为测试后 {2} h。当前可比较 {3} 个窗口；时段包含开始、不包含结束。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "测试总时长按末次−首次，不额外加一个采样周期，不乘动物数；并集不重复计算日历重叠。内部缺测不等于连续实测，另列采样间隔与最长缺口。Run间隔按原始开始时间排序后相邻Run计算。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "清洗文件标记的已删除时点，不跨缺失积分",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "源Run裁切结束必须晚于开始",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "源Run边界，不跨文件积分",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "源小时窗口：[{1}, {2}) h；附加偏移：{3} h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "源开始日期时间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "源摄入模式无效",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "源结束日期时间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "源跨度{1} h，比共同窗{2} h多{3} h（至少24h）；请明确选择并确认该Run的源起止时间",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "源进食/饮水模式：按各源文件与变量分别处理（具体模式见每Run记录）。累计通道在每鼠每原Run内作差，首条及计数器下降处为空；增量通道保留增量。先转换为间隔增量，再按各导出通道设置表示，不跨Run差分。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "源进食/饮水模式：每采样间隔增量，保留增量值；未换算为每小时摄入量。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "源进食/饮水模式：累计值。导出时对每鼠、每原Run内保留的相邻记录作差，首条及计数器下降/重置处为空；不跨Run求差。先得到每采样间隔增量（g/mL），再按导出设置表示。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "滚动只用于绘图；先按所选策略补有两端观测的短缺口，再计算1–12点均值。长缺口、跨源Run和边界不外推；统计不使用补点。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "滚动平均点数必须在 1–12 之间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "点 ×",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "热量",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "用户另行启用的定制扩展，并非CalR默认流程：校正方法",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "界面文字管理",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "界面文字配置不是有效的 JSON",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "界面文字配置的格式或条目数无效",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "界面文字配置超过 4 MB",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "界面文字配置须以 JSON 保存",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "的已知增量从0累加；缺失仍为空，附Export.*.Interval增量列供本程序准确重导入。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "相交",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "相交 {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "相交 {1}；起止差",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "相交 {1}；起止差 {2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "相交 {1}；起止差 {2} h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "真实记录的Source.DateTime/Source.Subject/Source.Run保留来源。Continuous.Interrupt=TRUE表示空白断点，FALSE表示真实行。原输入字节保留在包内input。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "短缺失补点仅用于绘图；滚动相邻点不是独立样本。补点及窗口标记见完整分析包。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "短缺失补点数需为0–120的整数",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "确认 / 状态",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "确认该Run源时段",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "空白断点行超过50万条，请核对分箱时长",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "端点平均数必须为1–100条",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "端点平均数需为1–100的整数",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "端点平均跨越较长时段；可减少平均数或用人工称重文件复核",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "端点按有效记录平均，包括重复值；不等同于独立称重事件",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "端点记录不足，首尾各用{1}条，避免两端重复使用同条记录",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "第 {1} 条动态文字的占位符无效",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "第 {1} 条文字为空或超过长度限制",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "第 {1} 条文字的原位设置无效",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "第 {1} 条文字的页面范围无效",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "第 {1} 条界面文字重复",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "第1天起点必须是分析结束前的非负小时数",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "第{1}天",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "第{1}天：",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "第{1}天：{2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "第{1}天：{2} →",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "第{1}天：{2} → {3}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "第{1}批 {2} [{3}]；动物 {4}；BOX {5} -> {6}；{7}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "第二份找不到第一份结束钟表时刻之后的有效数据，请核对范围",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "第二份新增BOX",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "第二份缺少BOX",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "第二段裁切界点：{1}；平移{2} h\n输出按BOX数值升序，每个BOX按时间升序。\n按{3}分钟分箱为续接后的空档填写时间和BOX，所有测量值留空。\n输入{4}行；输出{5}行；新增空白断点{6}行；第二段剔除{7}行；动物{8}只\n结果：{9} → {10}；{11} h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "笼号",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "箱线图与模型结果已更新；每天/时段每个点为一只动物的未平滑均值。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "箱（当前",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "系统另存为窗口未能打开；请使用Edge或Chrome的另存为按钮：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "累计",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "累计值",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "累计值先作差",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "累计值（已知增量从0累加）",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "累计列为每只动物、",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "累计列按每只动物、每个源Run累计当前结果中的已知间隔值；缺失位置仍为空，不推算缺失摄入。Export.Feed.Interval/Export.Drink.Interval保留对应间隔值，供本程序重导入时保留首条和缺失后的有效增量。原仪器绝对计数器保留在input原文件副本。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "约 {1} 次",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "纵坐标轴刻度方向请选择向外或向内",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "组别 F(1,",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "组别 F(1, {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "组别 F(1, {1}) =",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "组别 F(1, {1}) = {2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "组别 P",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "组别 × 总质量完整模型无法拟合。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "组别与总质量的交互作用无法估计",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "组曲线阴影为SEM；所选个体叠加也按当前点数独立滚动。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "结束时间必须大于开始时间，且均为有限数值",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "结束＋时长",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "结果{1}：源小时裁剪{2}行；最终窗口剔除{3}行；保留{4}行；分析总平移{5} h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "结果实际首末记录：{1} 至 {2}；{3}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "结果的数据来源核验失败：未确认使用指定的Time plots剔除数据，已停止展示。请重新分析。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "结果表动物{1}不在绘图设置中",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "绘制{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "绘图Y轴上限必须大于下限，且范围不能过小",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "绘图Y轴范围必须为有限数值",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "绘图时间参考或CSV摄入类型声明不一致",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "绘图设置已修改，请点击“更新图形与分析”。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "绘图设置缺少{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "续接方式：{1}；重叠策略：{2}；n按核对的目标动物计数。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "续接结果为同一批{1}只动物的一个连续Run，不重编号BOX、不扩大动物样本量。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "续接预览已完成，可应用或导出。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "编号与BOX一致",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "缺少BOX笼位",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "缺少共同有效能量区间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "缺少可用体重变化",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "能量平衡与体重变化",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "能量总量仅覆盖共同有效时段，不外推至缺失时段；体重变化跨整个体重端点范围",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "自动计算 / 状态",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "自动计算：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "自动计算：{1} → {2}；{3} h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "自动识别",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "自动识别（请核对）",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "自动；",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "自动；分析范围 {1} → {2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "自定义合并时间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "自定义裁切可选起始+结束、起始+时长、结束+时长，另一项自动计算；时长单位h，时间精确到整秒。仅纳入一个Run时只采用自定义模式并保留原始日期。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "自定义裁切填写方式无效",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "至少一组没有有效动物；当前仅绘制有数据的一组，不提供两组检验",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "至少选择一个Run",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "草稿修改会在当前页面立即预览。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "行 →",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "行、",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "行。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "行（Group=Non、Group.Code=2）。可导出修改后结果CSV。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "行，保留",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "行，其中Non",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "行，删除",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "行，第二段剔除",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "行，重叠处理",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "行；",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "行；剔除",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "行；动物",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "行；结果",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "裁切参数已更改，请预览当前两项输入计算的范围。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "裁切方案已更改，请先刷新候选并重新预览。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "裁切时段的Run不在本次纳入范围：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "裁切时长须为有限正数（小时）",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "裁切时长（h）",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "裁切时间须精确到整秒，请调整时长",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "裁切结束时间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "裁切结束时间必须晚于开始时间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "裁切范围已预览，可应用到Time plots或导出逐Run CSV与说明。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "裁切起始时间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "裁切预览：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "裁切预览：{1}行 → {2}行；剔除{3}行，保留{4}只动物。原始日期范围与分析对齐范围分别见下方。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "裁剪窗口没有记录：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "裁剪范围或偏移无效；小时数相对于各Run原始起点",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "观测均值",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "记录",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "记录范围 · 仅标时长与间隔（无横坐标）",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "记录范围 · 自动适配时间轴",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "设置已变化，请重新核查并预览续接。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "设置已更改，请重新生成QC。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "设置已更改，请重新生成。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "设置解析失败：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "该Run在自定义共同范围中没有记录",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "该指标和时段没有总质量回归图",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请一次选择1–32个CSV文件",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先启用个体曲线和样本数据分析，并更新Time plots",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先在Crop runs导入1–32个Run文件",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先在Time plots完成当前设置的分析并确认剔除结果；如确需原始数据，请手动勾选使用未剔除原始数据。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先在Time plots完成当前设置的分析；筛除结果将供Box plots和Quality Control共同使用。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先完成Time plots分析。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先完成Time plots分析并确认筛除结果，再运行Box plots或Quality Control；如确需未剔除原始数据，请手动勾选对应选项",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先完成当前设置的Time plots分析。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先完成当前设置的Time plots分析。完成后会暂存筛除后的逐条数据和样本分组，供另存为CSV。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先导入CSV",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先导入TSE CSV",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先导入TSE CSV文件",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先导入TSE或CalR测量数据",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先导入数据",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先导入测量数据",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先导入测量数据，再导入QC参数文件",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先应用或取消当前文字修改。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先明确选择长Run的实际源时段",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先点击“修改完成”，再导出当前修改后结果。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先点击“读取这两个文件”，完成读取后再合并。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先确定源文件日期格式，再导入数据。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先确定源文件日期格式，选择日/月/年、月/日/年或年/月/日，再导入数据",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先读取两个选中的文件，再计算合并范围。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先读取两份Run文件",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先读取实验数据",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先读取或取消待导入文件。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先读取或取消待读取文件。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先读取文件并预览当前裁切范围。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先选择源Run。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先选择源文件日期格式",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先选较早的 Run 作为首段。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请先预览当前裁切范围。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请分别选择两个独立Run的CSV或CalR Data文件。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请分别选择第1和第2个文件。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请在 Time plots 设置有效的分箱时长，换算后须在 1 秒到 24 小时之间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请在 Time plots 输入有效的分箱时长。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请在Combine runs分别选择第1和第2个CSV/CalR数据文件，再一起读取",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请在动物表补全 {1} 只动物的有效总质量（g） {2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "请在图下方选择1–8只动物并设置曲线颜色",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请在图下方选择1–8只动物；同图最多8只",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请在浏览器打开本地程序地址：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请填写完整有效的裁切日期时间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请填写完整的合并日期时间，例如2026-10-16 08:00:00",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请填写完整的源Run起止日期时间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请填写有效的原文和范围。动态原文须含不同的占位符，中间用固定文字隔开。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请填写结束时间和测试时长",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请填写自定义日期时间并预览。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请填写起始时间和测试时长",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请填写饲料可代谢热量（kcal/g），或导入分动物热量CSV。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请完成所选的两项，时长须大于0",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请明确确认该Run的自定义裁切起止时间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请明确选择各Run的裁切时间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请核对参数后生成QC；热量留空时不会假定饲料热量。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请核对笼位与编号，并勾选确认两份文件中同笼位确为同一只动物",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请求失败",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请添加1–32个拆分窗口并选择当前分析片段",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请添加拆分窗口",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请至少选择一项时间图指标。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请至少选择一项组间比较指标",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请设置不同的开关灯时刻",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请设置不同的开灯、关灯时刻（0–24）",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请设置不同的有效开关灯时刻",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请输入#RRGGBB",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请输入带#的六位十六进制代码。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择 SVG、PDF 或两种格式",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择Combine、Continuous或Split",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择一个有保留记录的Run导出CSV",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择两个不同的 Run。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择两份不同的Run，第一份必须是较早的实验",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择列表中的绘图字体",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择各指标内或所有已选指标的校正范围",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择同一只动物",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择实际源日期",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择当前已纳入的QC动物",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择文件，或使用当前已读取的原始Run。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择最大重叠时间或自定义合并时间",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择有效的开始天和结束天（从第1天起计）",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择有效的示例模板",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择有效记录或数值更新段作为端点平均单位",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择源文件实际日期顺序。未选择前，文件选择与拖入均不可用；不自动猜测日期。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择短缺失插值或保留断点",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择组均值或个体曲线绘图模式",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择绘图字体",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择要导出的指标、测试窗口和回归图",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择要拆分的原始Run",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择饲料或体重变化CSV",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "请选择饲料热量或体重变化CSV",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "读取后显示文件内容和时间范围。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "读取失败：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "读取失败：{1}；原数据未改变，本批文件未写入，请修改后重试。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "读取并替换全部Run",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "读取并追加Run",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "读取未完成：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "读取未完成：{1}；请修改文件或格式后重新读取。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "读取格式：{1}；进食模式：{2}；饮水模式：{3}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "读取范围后显示。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "起始日期参考：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "起始时间、结束时间、测试时长请至少填写两项",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "起始＋时长",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "起始＋结束",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "跑轮列 {1} 的单位 {2} 未识别，请标明每间隔距离或转数",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "距最早记录（",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "跨批次合并仅对齐时间；内置组间检验未调整批次，批次与组别混杂时不能解释为独立处理效应",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "跨页面通用",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "输入SHA256：{1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "输入{1}：SHA256={2}；日期{3}；编码{4}；feed={5}，drink={6}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "输入两项，另一项自动计算；精确到秒",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "输入文件没有所选指标 {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "追加后最多保留32个Run，请使用替换导入开始新数据集",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "追加时分组或体重无效",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "追加时分组设置无效",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "追加期间原始Run发生变化，请重新读取；本批文件未写入",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "选择仅控制图形，统计仍使用下方A/B分组。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "逐日窗口以测试共同时间参考加第1天起点划分，窗口包含开始、不包含结束；明期可能由窗口首尾两段组成。QC先在整个所选分析时窗计算，再按天汇总；滚动和分箱不改变日均值或P值。逐日检验是各天内的两组比较，不是跨日重复测量或组别×时间检验。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "通用值",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "重叠模式的源时段必须恰好为共同窗{1} h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "重新导入：日期选择{1}，源进食/饮水优先按文件设置自动读取；若手动指定，则须与各通道的导出类型一致。",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "长间隔已压缩，横向距离不按统一时间比例。起止与间隔以秒级标注为准。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "长间隔已压缩；横向距离不按统一时间比例，以标注为准。显示省略秒。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "间隔",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "间隔 {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "间隔 {1}：{2}  ·  {3} → {4}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "间隔 {1}；起止差",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "间隔 {1}；起止差 {2}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "间隔 {1}；起止差 {2} h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "间隔超过1小时：第二份测试总时长必须严格大于24小时",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "附加时间偏移改变了光周期相位；明暗阴影参考对齐后的共同时间轴，明暗期统计仍按原始记录时刻计算",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "需要有效数值",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "非正时间间隔",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "预览后显示",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "预览已关闭，草稿仍可继续修改。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "颜色必须为 #RRGGBB",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "颜色请输入带#的六位十六进制代码，例如#96ACD3。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "饲料热量",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "饲料热量中的动物{1}不属于当前数据集",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "饲料热量大于10 kcal/g，请核对是否误填了kJ/g或其他单位",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "饲料热量必须是正数，单位kcal/g",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "首尾相接",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "首尾相接；起止差",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "首尾相接；起止差 {1}",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "首尾相接；起止差 {1} h",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "默认保持DMY和每间隔增量；Source.DateTime继续使用年-月-日来源时间。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "默认报告CalR模型P；不作跨天/时段/指标额外校正。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "（不足24h）",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "（本机缺少所选字体，已使用后备）",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "（隐藏）",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "）及A/B编码。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "，两份笼位集合必须完全相同",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "，仅列前32个，其余可直接输入",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "，可估",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "，摄入类型优先按文件设置自动读取。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "，饮水",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "：Feed1/Drink1持续非递减且有多次增长，呈累计趋势；默认选择“累计值先作差”，请按仪器设置核对。该选项不影响RER/VO2/EE",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "：Time plots清洗导出文件，摄食/饮水已为间隔增量；按源文件模式读取时不再次作差，Filter.GapBefore标记的已删除时点不跨越积分。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "：已识别CalR标准逐时数据；vo2/vco2按mL/h、ee按kcal/h读取，subject.mass用于动物体重。分组请按实验记录核对。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "：所选输入",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "：未找到VO2(3)，不会使用归一化的VO2(1)/(2)替代",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "：没有RER列，已用每行VCO2/VO2计算，未使用组均值相除",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "：累计列附带Export.*.Interval增量；按文件累计设置读取时，保留首条及缺失后的增量，不重复差分。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "：缺失/非数字读数：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "：计划",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；PDF实际字体：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；QC表",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；RER实际范围[{1}, {2}]",
+  "template": true
+ },
+ {
+  "scope": "all",
+  "source": "；以当前填写值为准，修改后重新生成。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；保留各行其他有效指标，不补零",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；原数据未改变，本批文件未写入，请修改后重试。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；可从原始数据重新预览。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；多出",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；实际保留记录：",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；总时长",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；总跨度",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；拟合需至少3只动物且Δ体重有变异",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；描述性拟合：EB =",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；新增空白断点",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；时窗 [",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；时窗内",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；未绘制",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；第1天起点为测试后",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；裁剪",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；请修改文件或格式后重新读取。",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；请裁剪窗口或选择保留先前/后续Run",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；起止差",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；进食",
+  "template": false
+ },
+ {
+  "scope": "all",
+  "source": "；饮水",
+  "template": false
+ }
+]

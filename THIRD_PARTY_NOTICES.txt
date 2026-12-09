@@ -1,0 +1,26 @@
+TSE TimePlot third-party notices
+
+The root MIT license covers the TSE TimePlot project code and its own documentation.
+The notices below apply separately to the dependencies, font and Go runtime.
+Paths are relative to the source directory containing go.mod.
+
+1. github.com/go-pdf/fpdf v0.9.0
+   https://github.com/go-pdf/fpdf
+   MIT. See vendor/github.com/go-pdf/fpdf/LICENSE.
+
+2. golang.org/x/text v0.23.0
+   https://pkg.go.dev/golang.org/x/text
+   BSD-style license and patent grant. See vendor/golang.org/x/text/LICENSE and PATENTS.
+
+3. Noto Sans SC, Adobe and the Noto Sans SC designers
+   https://github.com/google/fonts/tree/main/ofl/notosanssc
+   SIL Open Font License 1.1. See assets/OFL.txt.
+   assets/chart.ttf is a static weight-400 instance of the Noto Sans SC variable
+   font. It is embedded as a fallback for vector PDF text.
+
+4. Go standard library and runtime
+   https://go.dev/LICENSE
+   BSD-style license. See GO_LICENSE.
+
+CalR, TSE, PhenoMaster and LabMaster are the names of the referenced tools or
+formats. The TSE TimePlot implementation is an independent project.

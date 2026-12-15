@@ -1,5 +1,12 @@
 # 更新记录
 
+## 1.2.35 — 2026-12-15
+
+- Added a bilingual interface and removed the development text editor.
+- Added configurable spacing for combined box plots and a compact single-period layout.
+- Moved the individual-curve overlay and sample checks into a collapsed Advanced curve analysis section.
+- Organized the application under `cmd/tse-timeplot`, moved build scripts and documentation into dedicated directories, and rewrote the bilingual README.
+
 ## 1.2.34 — 2026-12-08
 
 - Windows 便携版和公开源码统一使用合成模板。

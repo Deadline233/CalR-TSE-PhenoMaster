@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 392" width="900" height="392" role="img" aria-labelledby="flow-title flow-desc">
+  <title id="flow-title">CalR two-group model selection</title>
+  <desc id="flow-desc">Each animal contributes one mean per measure and period. Use one-way ANOVA for mass-independent measures. For mass-dependent measures, test the group by body mass interaction. Retain the interaction if P is below 0.05, otherwise use common-slope ANCOVA.</desc>
+  <defs><marker id="end" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#547583"/></marker></defs>
+  <rect width="900" height="392" fill="#fff"/>
+  <g fill="none" stroke="#547583" stroke-width="1.8" marker-end="url(#end)">
+    <path d="M450 48 V63 H159 V83"/><path d="M450 63 H588 V83"/>
+    <path d="M159 155 V280"/><path d="M588 155 V179"/>
+    <path d="M588 229 V244 H455 V280"/><path d="M588 244 H742 V280"/>
+  </g>
+  <g stroke-width="1.3">
+    <rect x="256" y="5" width="388" height="43" rx="7" fill="#ecf2f5" stroke="#9bb0ba"/>
+    <rect x="28" y="86" width="262" height="69" rx="7" fill="#f0f5fa" stroke="#9bb4c8"/>
+    <rect x="335" y="86" width="506" height="69" rx="7" fill="#eff7f5" stroke="#8eb9ae"/>
+    <rect x="390" y="182" width="396" height="47" rx="7" fill="#fff" stroke="#8eb9ae"/>
+    <rect x="28" y="283" width="262" height="62" rx="7" fill="#f0f5fa" stroke="#9bb4c8"/>
+    <rect x="324" y="283" width="262" height="62" rx="7" fill="#eff7f5" stroke="#8eb9ae"/>
+    <rect x="611" y="283" width="262" height="62" rx="7" fill="#eff7f5" stroke="#8eb9ae"/>
+  </g>
+  <g font-family="Arial,'Microsoft YaHei','Noto Sans CJK SC',sans-serif" text-anchor="middle" fill="#193544">
+    <text x="450" y="33" font-size="18">One mean per animal, measure and period</text>
+    <g font-size="19"><text x="159" y="113">Mass-independent</text><text x="588" y="113">Mass-dependent</text></g>
+    <g font-size="13"><text x="159" y="139">RER, temperature, wheel running, activity</text><text x="588" y="139">VO₂, VCO₂, EE / Heat, food and water intake</text></g>
+    <text x="588" y="202" font-size="16">Use body mass (g) as a covariate</text>
+    <text x="588" y="222" font-size="14">Test the group × body mass interaction</text>
+    <g font-size="15" fill="#355d61"><text x="512" y="267">P ≥ 0.05</text><text x="680" y="267">P &lt; 0.05</text></g>
+    <g font-size="19"><text x="159" y="309">One-way ANOVA</text><text x="455" y="309">Common-slope ANCOVA</text><text x="742" y="309">GLM with interaction</text></g>
+    <g font-size="14"><text x="159" y="332">Compare group means</text><text x="455" y="332">Estimate the mass-adjusted difference</text><text x="742" y="332">Compare at the reference body mass</text></g>
+    <text x="450" y="377" font-size="14" fill="#516570">The results explain when body mass is missing or a model cannot be estimated.</text>
+  </g>
+</svg>

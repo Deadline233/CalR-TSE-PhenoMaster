@@ -10,7 +10,8 @@ import tempfile
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parent.parent
-TEMPLATE_DIR = Path("assets/templates")
+APP = Path("cmd/tse-timeplot")
+TEMPLATE_DIR = APP / "assets/templates"
 SYNTHETIC_SHA256 = {
     "CombineRuns_Run1.csv": "c1544d5b96218cf59ceeb72342dfc1643a57c10993d31be2d3167fdfa268ab87",
     "CombineRuns_Run2.csv": "f55ba48c1153e18fc7023508af8663ac8a0726b1a253129d89c2959ff3556d0f",
@@ -20,8 +21,8 @@ SYNTHETIC_SHA256 = {
     "TimePlots_48h_Template.csv": "953da6f6023f16055c0ddd5a342a8394d7a9c6790944cc47d58b39e5dfb99e73",
 }
 PORTABLE_FILES = (
-    "VERSION", "QUICKSTART_中文.txt", "LICENSE", "GO_LICENSE", "THIRD_PARTY_NOTICES.txt",
-    "CITATION.cff", "CHANGELOG.md", "RELEASE_NOTES.md", "assets/OFL.txt",
+    str(APP / "VERSION"), "README.md", "docs/QUICKSTART_中文.txt", "LICENSE", "GO_LICENSE", "THIRD_PARTY_NOTICES.txt",
+    "CITATION.cff", "CHANGELOG.md", "RELEASE_NOTES.md", str(APP / "assets/OFL.txt"),
 )
 DATA_SUFFIXES = {
     ".csv", ".tsv", ".xlsx", ".xls", ".calr", ".zip", ".gz", ".7z", ".rar", ".tar",
@@ -45,15 +46,15 @@ def source_paths():
 
 
 def audit_source(tag=""):
-    version = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
+    version = (ROOT / APP / "VERSION").read_text(encoding="utf-8").strip()
     if not re.fullmatch(r"(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)", version):
         raise ValueError(f"Invalid release version: {version}")
     if tag and tag != f"v{version}":
         raise ValueError(f"Tag {tag} does not match VERSION {version}")
     for name, marker in {
-        "ui.html": f"TSE TimePlot {version} ·",
-        "README.md": f"版本 {version} ·",
-        "QUICKSTART_中文.txt": f"TSE TimePlot {version} ·",
+        str(APP / "ui.html"): f"TSE TimePlot {version} ·",
+        "README.md": f"Version {version}",
+        "docs/QUICKSTART_中文.txt": f"TSE TimePlot {version} ·",
         "CITATION.cff": f"version: '{version}'",
         "CHANGELOG.md": f"## {version} —",
         "RELEASE_NOTES.md": f"# TSE TimePlot v{version}",
@@ -68,7 +69,7 @@ def audit_source(tag=""):
     for path in source_paths():
         if path in approved:
             continue
-        if path.suffix.lower() in DATA_SUFFIXES or path.parts[:2] == ("testdata", "regression"):
+        if path.suffix.lower() in DATA_SUFFIXES or ("regression" in path.parts and "testdata" in path.parts):
             raise ValueError(f"Data or generated artifact is outside the public allowlist: {path}")
         if path.name in {"interface-text.json", "TSE_TimePlot_interface_text.json", ".env"}:
             raise ValueError(f"Local configuration file cannot be released: {path}")
@@ -85,13 +86,13 @@ def package_windows(binary, output, version):
     if (file[:2], file[pe:pe + 4], struct.unpack_from("<H", file, pe + 4)[0],
             struct.unpack_from("<H", file, pe + 24 + 68)[0]) != (b"MZ", b"PE\0\0", 0x8664, 2):
         raise ValueError("Expected a Windows x64 GUI executable")
-    for path in [Path("VERSION"), Path("ui.html"), *(TEMPLATE_DIR / name for name in SYNTHETIC_SHA256)]:
+    for path in [APP / "VERSION", APP / "ui.html", APP / "i18n.js", APP / "locales.json", *(TEMPLATE_DIR / name for name in SYNTHETIC_SHA256)]:
         if (ROOT / path).read_bytes() not in file:
             raise ValueError(f"Executable was not built from this release's {path}")
     output.mkdir(parents=True, exist_ok=True)
     dirname = f"TSE_TimePlot_Windows_x64_v{version}"
     archive = output / f"{dirname}.zip"
-    entries = {"TSE_TimePlot.exe": file, **{name: (ROOT / name).read_bytes() for name in PORTABLE_FILES}}
+    entries = {"TSE_TimePlot.exe": file, **{Path(name).name: (ROOT / name).read_bytes() for name in PORTABLE_FILES}}
     with ZipFile(archive, "w") as handle:
         for name, contents in sorted(entries.items()):
             entry = ZipInfo(f"{dirname}/{name}")
@@ -120,7 +121,7 @@ def main():
     with tempfile.TemporaryDirectory(prefix="tse-timeplot-release-") as folder:
         binary = Path(folder) / "TSE_TimePlot.exe"
         subprocess.check_call([args.go, "build", "-mod=vendor", "-buildvcs=false", "-trimpath",
-                               "-ldflags", "-s -w -H=windowsgui", "-o", str(binary), "."], cwd=ROOT, env=env)
+                               "-ldflags", "-s -w -H=windowsgui", "-o", str(binary), "./cmd/tse-timeplot"], cwd=ROOT, env=env)
         package_windows(binary, args.output.resolve(), version)
 
 

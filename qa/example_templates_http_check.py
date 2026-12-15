@@ -5,7 +5,7 @@ import io
 import json
 from pathlib import Path
 
-VERSION = (Path(__file__).resolve().parents[1] / "VERSION").read_text().strip()
+VERSION = (Path(__file__).resolve().parents[1] / "cmd/tse-timeplot/VERSION").read_text().strip()
 import re
 import subprocess
 import sys

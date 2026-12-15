@@ -106,4 +106,4 @@ def make_templates(directory, batches, mass, source_note):
 
 
 if __name__ == "__main__":
-    make_templates(ROOT / "assets/templates", *synthetic_data(), "Synthetic training data")
+    make_templates(ROOT / "cmd/tse-timeplot/assets/templates", *synthetic_data(), "Synthetic training data")

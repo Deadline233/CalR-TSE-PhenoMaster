@@ -9,7 +9,6 @@ from pathlib import Path
 
 SOURCE = Path(__file__).resolve().parent.parent
 UI_CHECKS = {
-    "interface_text_ui_test.js": 6,
     "ui_state_test.js": 11,
     "time_plots_ui_test.js": 5,
     "shared_filter_ui_test.js": 5,
@@ -71,13 +70,13 @@ def run_checks(args, *, go_flags=(), private_http=None, required_tests=()):
 
     ui = []
     for script, count in UI_CHECKS.items():
-        log = run(["node", script], script + ".log", 30)
+        log = run(["node", "qa/ui/" + script], script + ".log", 30)
         if sum(line.startswith("PASS:") for line in log.splitlines()) != count or "DONE:" not in log:
             raise SystemExit(script + " did not finish all groups")
         ui.append({"script": script, "groups": count})
 
     binary = output / ("TSE_TimePlot_test_native.exe" if os.name == "nt" else "TSE_TimePlot_test_native")
-    run([args.go, "build", "-mod=vendor", "-buildvcs=false", "-trimpath", "-o", str(binary), "."], "native_build.txt")
+    run([args.go, "build", "-mod=vendor", "-buildvcs=false", "-trimpath", "-o", str(binary), "./cmd/tse-timeplot"], "native_build.txt")
     http_checks = {**(private_http or {}), **PUBLIC_HTTP}
     for script, subdir in http_checks.items():
         run([sys.executable, "-X", "utf8", "qa/" + script, str(binary), str(output / subdir)], script + ".log")

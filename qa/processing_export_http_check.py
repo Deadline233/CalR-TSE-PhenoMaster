@@ -18,7 +18,7 @@ import zipfile
 from datetime import datetime, timedelta
 from pathlib import Path
 
-VERSION = (Path(__file__).resolve().parents[1] / "VERSION").read_text().strip()
+VERSION = (Path(__file__).resolve().parents[1] / "cmd/tse-timeplot/VERSION").read_text().strip()
 
 binary, output = map(Path, sys.argv[1:3]);output.mkdir(parents=True, exist_ok=True)
 opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
@@ -56,7 +56,7 @@ def check_box_geometry(graph, request):
     else:assert all(len(v)==8 and v[0]==v[2] and v[4]==v[6] and v[3]==v[5] for v in comparisons)
     legend=[t for t in root.findall("s:text",ns) if t.text in request["Config"]["GroupNames"] and float(t.attrib["y"])<80]
     assert len(legend)==2 and legend[0].attrib["x"]==legend[1].attrib["x"]
-    assert float(legend[0].attrib["x"])>request["Config"]["Width"]*.5
+    assert float(legend[0].attrib["x"])>float(root.attrib["width"])*.5
     assert float(legend[0].attrib["y"])<float(legend[1].attrib["y"])
     assert [t.text for t in legend]==request["Config"]["GroupNames"]
     metadata=json.loads(root.find("s:metadata",ns).text)
@@ -109,14 +109,20 @@ def check_split_figures(call, request):
     request = {**request, "Config": config, "Metrics": ["rer", "vo2"],
                "Period": "All", "PAdjust": "BH", "ShowPoints": False}
     unsplit = json.loads(call("boxplots", request))["Graphs"]
-    assert len(unsplit) == 2
+    wider_gap = json.loads(call("boxplots", {**request, "PeriodGap": 90}))["Graphs"]
+    assert len(unsplit) == len(wider_gap) == 2
     bottom = config["Height"] - 105
-    for graph in unsplit:
+    def period_centers(graph):
         ticks = sorted(v[0] for _, v in box_paths(graph, "#334155")
                        if len(v) == 4 and v[1] == bottom and v[0] == v[2] and v[3] == bottom + 5)
         assert len(ticks) == 6
-        assert abs((ticks[2] + ticks[3] - ticks[0] - ticks[1]) / 2
-                   - (config["Width"] - 122) * .8 / 3) < .002
+        return [(ticks[i] + ticks[i + 1]) / 2 for i in (0, 2, 4)]
+
+    for graph, spaced in zip(unsplit, wider_gap):
+        centers = period_centers(graph)
+        wider_centers = period_centers(spaced)
+        assert graph["Phases"] == spaced["Phases"]
+        assert all(wider_centers[i + 1] - wider_centers[i] > centers[i + 1] - centers[i] for i in (0, 1))
         for color in config["Colors"]:
             assert sum(p.get("fill") == color and p.get("d").endswith(" Z")
                        for p, _ in box_paths(graph)) == 3

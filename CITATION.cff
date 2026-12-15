@@ -4,7 +4,7 @@ type: software
 title: TSE TimePlot
 authors:
   - name: TSE TimePlot contributors
-version: '1.2.34'
+version: '1.2.35'
 date-released: '2026-12-08'
 license: MIT
 keywords:

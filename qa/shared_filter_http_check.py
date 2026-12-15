@@ -14,7 +14,7 @@ import zipfile
 from datetime import datetime, timedelta
 from pathlib import Path
 
-VERSION = (Path(__file__).resolve().parents[1] / "VERSION").read_text().strip()
+VERSION = (Path(__file__).resolve().parents[1] / "cmd/tse-timeplot/VERSION").read_text().strip()
 
 binary, output = map(Path, sys.argv[1:3])
 output.mkdir(parents=True, exist_ok=True)

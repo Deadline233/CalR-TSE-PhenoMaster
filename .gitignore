@@ -2,7 +2,7 @@
 /ci-output/
 /qa-results/
 /validation_results/
-/testdata/regression/
+/cmd/tse-timeplot/testdata/regression/
 /examples/
 /qa/timeplot.svg
 /qa/timeplot.pdf
@@ -34,9 +34,9 @@ interface-text.json
 TSE_TimePlot_interface_text.json
 
 # Approved synthetic examples embedded by the public build.
-!/assets/templates/CombineRuns_Run1.csv
-!/assets/templates/CombineRuns_Run2.csv
-!/assets/templates/ContinuousRuns_Part1.csv
-!/assets/templates/ContinuousRuns_Part2.csv
-!/assets/templates/CropRuns_48h_Template.csv
-!/assets/templates/TimePlots_48h_Template.csv
+!/cmd/tse-timeplot/assets/templates/CombineRuns_Run1.csv
+!/cmd/tse-timeplot/assets/templates/CombineRuns_Run2.csv
+!/cmd/tse-timeplot/assets/templates/ContinuousRuns_Part1.csv
+!/cmd/tse-timeplot/assets/templates/ContinuousRuns_Part2.csv
+!/cmd/tse-timeplot/assets/templates/CropRuns_48h_Template.csv
+!/cmd/tse-timeplot/assets/templates/TimePlots_48h_Template.csv

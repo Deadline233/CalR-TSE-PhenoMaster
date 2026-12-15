@@ -1,6 +1,19 @@
-# TSE TimePlot v1.2.34
+# TSE TimePlot v1.2.35
 
-- Windows 便携版与公开源码统一内置合成示例。Time plots、批次整理、时间裁切和实验接续均可导出示例或空白 CSV。
-- 发行构建统一核对程序版本、发布标签和示例文件校验值，生成 Windows x64 便携版及 SHA-256 校验文件。
+## English
 
-Windows 用户可解压便携包并运行 `TSE_TimePlot.exe`。程序通过本机浏览器操作。开发者可使用源码归档构建或运行公开测试。
+- Switch the interface and application messages with the Chinese/English button. The development text editor has been retired.
+- Set the spacing between summary periods in a combined box plot. Single-period figures use a compact layout in preview and in SVG/PDF.
+- Time plots now groups the individual-curve overlay and sample checks under Advanced curve analysis, collapsed by default.
+- Reorganized the source tree and rewrote the bilingual quick start.
+
+Download and extract the Windows x64 ZIP, then run `TSE_TimePlot.exe`. The accompanying SHA256SUMS.txt contains the ZIP checksum.
+
+## 简体中文
+
+- 右上角新增「中文/English」按钮，可切换界面和程序提示。已移除开发版文字编辑器。
+- 箱线图多时段合图可设置间距。单时段预览及 SVG/PDF 使用紧凑布局。
+- 时间曲线将个体曲线叠加与样本检查放入默认折叠的「进阶曲线分析」。
+- 整理了源码目录，并重写中英文快速开始。
+
+下载并解压 Windows x64 ZIP，双击 `TSE_TimePlot.exe`。随附的 SHA256SUMS.txt 可校验 ZIP 文件。
